@@ -2,7 +2,7 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "agent-skills",
   "description": "An open marketplace for agent plugins and skills.",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "owner": {
     "name": "Cognitive Forge",
     "email": "opensource@cognitiveforge.ai"
@@ -41,8 +41,8 @@
     },
     {
       "name": "blueprints",
-      "description": "Skills for adopting, following, authoring, and maintaining Blueprints project memory.",
-      "version": "0.2.0-preview.3",
+      "description": "Spec-driven graph memory for teams building with AI agents, stored as small Markdown files in your Git repository.",
+      "version": "0.3.0",
       "author": {
         "name": "Cognitive Forge",
         "email": "opensource@cognitiveforge.ai"
@@ -51,27 +51,26 @@
       "repository": "https://github.com/Cognitive-Forge-AI/agent-skills",
       "license": "Apache-2.0",
       "keywords": [
-        "blueprints",
-        "skills",
+        "spec-driven-development",
         "project-memory",
-        "specs",
-        "decisions",
-        "working-memory",
-        "explorations",
-        "modular",
-        "retained-history"
+        "agent-memory",
+        "graph-memory",
+        "context-graph",
+        "knowledge-graph",
+        "agentic-development",
+        "ai-agents",
+        "decision-records",
+        "adr",
+        "markdown"
       ],
       "category": "productivity",
       "tags": [
-        "blueprints",
-        "agent-workflow",
-        "migration",
-        "upgrade",
-        "project-memory",
         "specs",
         "decisions",
         "working-memory",
-        "explorations"
+        "agent-workflow",
+        "migration",
+        "upgrade"
       ],
       "source": "./plugins/blueprints",
       "strict": true,

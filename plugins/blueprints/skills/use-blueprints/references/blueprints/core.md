@@ -5,7 +5,7 @@ Version: 0.2.0-preview.1
 
 ## 1. Purpose
 
-Blueprints is a strict-by-default, minimal-by-design methodology for building graph-ready project memory with humans and AI agents.
+Blueprints is a spec-driven methodology for building graph-based project memory with humans and AI agents. It is strict by default and minimal by design.
 
 Core defines identity, shared metadata, graph mechanics, and how consumers interpret adopted definitions. It defines no item types. Projects choose the extensions that do, and required rules stay strict within the chosen capabilities.
 
