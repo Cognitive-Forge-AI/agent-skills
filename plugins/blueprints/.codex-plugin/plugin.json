@@ -1,7 +1,7 @@
 {
   "name": "blueprints",
-  "version": "0.2.0-preview.3",
-  "description": "Skills for adopting, following, authoring, and maintaining Blueprints project memory.",
+  "version": "0.3.0",
+  "description": "Spec-driven graph memory for teams building with AI agents, stored as small Markdown files in your Git repository.",
   "skills": "./skills/",
   "author": {
     "name": "Cognitive Forge",
@@ -11,28 +11,30 @@
   "repository": "https://github.com/Cognitive-Forge-AI/agent-skills",
   "license": "Apache-2.0",
   "keywords": [
-    "blueprints",
-    "skills",
+    "spec-driven-development",
     "project-memory",
-    "specs",
-    "decisions",
-    "working-memory",
-    "explorations",
-    "modular",
-    "retained-history"
+    "agent-memory",
+    "graph-memory",
+    "context-graph",
+    "knowledge-graph",
+    "agentic-development",
+    "ai-agents",
+    "decision-records",
+    "adr",
+    "markdown"
   ],
   "interface": {
     "displayName": "Blueprints",
-    "shortDescription": "Skills for adopting, following, authoring, and maintaining Blueprints project memory.",
+    "shortDescription": "Spec-driven graph memory for teams building with AI agents, stored as small Markdown files in your Git repository.",
     "developerName": "Cognitive Forge",
     "category": "productivity",
     "websiteURL": "https://github.com/Cognitive-Forge-AI/agent-skills/tree/main/plugins/blueprints",
-    "longDescription": "Keep repository work aligned with Blueprints project memory, including specifications, decisions, migrations, and upgrades. Preserve traceability as projects evolve.",
+    "longDescription": "Blueprints records what your project should do, and why, as a directed graph of small Markdown files in your Git repository. Specs capture current intent, Decisions preserve the reasoning behind it, and each agent can load only the context a task needs.",
     "capabilities": [
       "Set up Blueprints in a repository",
-      "Maintain project specifications and decisions",
-      "Keep project memory consistent",
-      "Migrate documentation to Blueprints",
+      "Keep Specs and Decisions current as the project changes",
+      "Give agents focused context from the memory graph",
+      "Import existing specs, ADRs, and design notes",
       "Upgrade existing Blueprints stores"
     ]
   }

@@ -1,6 +1,21 @@
 # Blueprints
 
-Blueprints gives you and your AI agents a shared project memory, stored in your repository as small, linked Markdown files. Specs capture current desired intent. Decisions preserve the reasoning behind important choices. Agents get focused context without turning the memory into a task log, and you review every change in Git.
+**Spec-driven graph memory for teams building with AI agents.**
+
+Blueprints records what your project should do, and why, as a directed graph of small Markdown files in your Git repository. Your team and its agents share one source of truth. It works across agents like Claude Code, Codex, and GitHub Copilot, and each one can load only the context a task needs.
+
+**Specs capture current intent. Decisions preserve the reasoning behind it.**
+
+Strict by default, minimal by design: adopt only the extensions your project needs, and their rules apply across the board.
+
+## What's under the hood?
+
+Blueprints is modular, built from these parts:
+
+- **Core** gives every item a stable identity and common graph mechanics.
+- **Project Memory** adds durable Specs and Decisions.
+- **Working Memory** (optional) holds temporary context in Explorations you can delete once the lasting parts are recorded.
+- The **Markdown binding** keeps the memory portable and reviewable like code, by humans and agents.
 
 ## Get started
 
@@ -77,6 +92,10 @@ The packaged definitions cover the details: [Core](skills/use-blueprints/referen
 
 ## Updates and other harnesses
 
-Updating the plugin doesn't change your store. Your project keeps its declared version until you run `upgrade-blueprints`.
+This plugin bundles Blueprints 0.2.0-preview.1. The plugin has its own version number, so the two are independent.
+
+Updating the plugin doesn't change your store. Your project keeps its declared version until you run `upgrade-blueprints`, which moves older stores up to the bundled version.
+
+The [plugin changelog](CHANGELOG.md) lists changes to the skills and packaging, and the [Blueprints changelog](skills/use-blueprints/references/blueprints/CHANGELOG.md) lists changes to the framework.
 
 The [marketplace README](https://github.com/Cognitive-Forge-AI/agent-skills#install) covers update commands, plus setup for VS Code, Cursor, OpenCode, and other harnesses that read skill directories.

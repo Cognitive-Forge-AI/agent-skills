@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "An open marketplace for agent plugins and skills.",
-    "version": "0.3.0"
+    "version": "0.4.0"
   },
   "plugins": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "blueprints",
       "source": "plugins/blueprints",
-      "description": "Skills for adopting, following, authoring, and maintaining Blueprints project memory."
+      "description": "Spec-driven graph memory for teams building with AI agents, stored as small Markdown files in your Git repository."
     }
   ]
 }
