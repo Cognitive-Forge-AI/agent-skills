@@ -11,7 +11,7 @@ Each plugin lives in `plugins/<name>/`. [`marketplace.json`](marketplace.json) i
 | Plugin | What it provides | Current version |
 | --- | --- | --- |
 | [Agent Loop](plugins/agent-loop) | Reusable workflow skills for coding agents and chat assistants. | 0.2.0 |
-| [Blueprints](plugins/blueprints) | Skills for adopting, following, authoring, and maintaining Blueprints project memory. | 0.2.0-preview.3 |
+| [Blueprints](plugins/blueprints) | Spec-driven graph memory for teams building with AI agents, stored as small Markdown files in your Git repository. | 0.3.0 |
 
 <!-- plugin-table:end -->
 
