@@ -17,38 +17,40 @@ Each plugin lives in `plugins/<name>/`. [`marketplace.json`](marketplace.json) i
 
 ## Install
 
-Every route below registers the marketplace as `agent-skills` and installs plugins as `<plugin>@agent-skills`. Start a new session, or reload plugins, after installing or updating.
+Every route below registers the marketplace as `cognitive-forge` and installs plugins as `<plugin>@cognitive-forge`. Start a new session, or reload plugins, after installing or updating.
+
+The marketplace was previously named `agent-skills`, which Claude Code reserves for Anthropic's own marketplaces. If you registered it under that name, remove it with your harness's `plugin marketplace remove agent-skills` command, then add it and install your plugins again. The repository address hasn't changed.
 
 ### Claude Code
 
 ```text
 /plugin marketplace add Cognitive-Forge-AI/agent-skills
-/plugin install <plugin>@agent-skills
+/plugin install <plugin>@cognitive-forge
 ```
 
-From a shell, use `claude plugin marketplace add Cognitive-Forge-AI/agent-skills` and `claude plugin install <plugin>@agent-skills`.
+From a shell, use `claude plugin marketplace add Cognitive-Forge-AI/agent-skills` and `claude plugin install <plugin>@cognitive-forge`.
 
 | Task | Command |
 | --- | --- |
-| Refresh the catalog | `claude plugin marketplace update agent-skills` |
-| Update a plugin | `claude plugin update <plugin>@agent-skills` |
+| Refresh the catalog | `claude plugin marketplace update cognitive-forge` |
+| Update a plugin | `claude plugin update <plugin>@cognitive-forge` |
 | Pin a tag or branch | `claude plugin marketplace add Cognitive-Forge-AI/agent-skills#<ref>` |
-| Uninstall a plugin | `claude plugin uninstall <plugin>@agent-skills` |
-| Remove the marketplace | `claude plugin marketplace remove agent-skills` (also uninstalls its plugins) |
+| Uninstall a plugin | `claude plugin uninstall <plugin>@cognitive-forge` |
+| Remove the marketplace | `claude plugin marketplace remove cognitive-forge` (also uninstalls its plugins) |
 
 ### Codex
 
 ```sh
 codex plugin marketplace add Cognitive-Forge-AI/agent-skills
-codex plugin add <plugin>@agent-skills
+codex plugin add <plugin>@cognitive-forge
 ```
 
 | Task | Command |
 | --- | --- |
-| Refresh the catalog | `codex plugin marketplace upgrade agent-skills`, then `codex plugin add <plugin>@agent-skills` again to update the installed copy |
+| Refresh the catalog | `codex plugin marketplace upgrade cognitive-forge`, then `codex plugin add <plugin>@cognitive-forge` again to update the installed copy |
 | Pin a ref | `codex plugin marketplace add Cognitive-Forge-AI/agent-skills --ref <ref>` |
-| Remove a plugin | `codex plugin remove <plugin>@agent-skills` |
-| Remove the marketplace | `codex plugin marketplace remove agent-skills` |
+| Remove a plugin | `codex plugin remove <plugin>@cognitive-forge` |
+| Remove the marketplace | `codex plugin marketplace remove cognitive-forge` |
 
 You can also browse and install from `/plugins` inside Codex.
 
@@ -56,10 +58,10 @@ You can also browse and install from `/plugins` inside Codex.
 
 ```sh
 copilot plugin marketplace add Cognitive-Forge-AI/agent-skills
-copilot plugin install <plugin>@agent-skills
+copilot plugin install <plugin>@cognitive-forge
 ```
 
-Refresh with `copilot plugin marketplace update agent-skills` and `copilot plugin update <plugin>`. Pin with `Cognitive-Forge-AI/agent-skills#<ref>`. Remove with `copilot plugin uninstall <plugin>` and `copilot plugin marketplace remove agent-skills`.
+Refresh with `copilot plugin marketplace update cognitive-forge` and `copilot plugin update <plugin>`. Pin with `Cognitive-Forge-AI/agent-skills#<ref>`. Remove with `copilot plugin uninstall <plugin>` and `copilot plugin marketplace remove cognitive-forge`.
 
 ### VS Code agent plugins
 

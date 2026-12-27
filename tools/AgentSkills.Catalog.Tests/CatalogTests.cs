@@ -7,7 +7,7 @@ public sealed class CatalogViewTests
     private static JsonObject Root() => JsonNode.Parse("""
         {
           "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-          "name": "agent-skills",
+          "name": "cognitive-forge",
           "description": "An open marketplace for agent plugins and skills.",
           "version": "0.3.0",
           "owner": { "name": "Cognitive Forge", "email": "opensource@cognitiveforge.ai", "url": "https://example.com" },
