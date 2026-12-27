@@ -13,7 +13,7 @@ internal sealed class MarketplaceFixture : IDisposable
         Catalog = new JsonObject
         {
             ["$schema"] = "https://anthropic.com/claude-code/marketplace.schema.json",
-            ["name"] = "agent-skills",
+            ["name"] = "cognitive-forge",
             ["description"] = "An open marketplace for agent plugins and skills.",
             ["version"] = "0.1.0",
             ["owner"] = new JsonObject { ["name"] = "Cognitive Forge", ["email"] = "opensource@cognitiveforge.ai" },
